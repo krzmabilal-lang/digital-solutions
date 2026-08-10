@@ -15,6 +15,7 @@ export default function Home() {
     { id: 4, name: 'ElevenLabs', likes: 76, dislikes: 3, comments: [], showComment: false },
     { id: 5, name: 'صفحات الهبوط', likes: 342, dislikes: 15, comments: [], showComment: false },
     { id: 6, name: 'مميزاتنا', likes: 189, dislikes: 7, comments: [], showComment: false },
+    { id: 7, name: 'Scalboost', likes: 0, dislikes: 0, comments: [], showComment: false },
   ];
 
   const [toolsData, setToolsData] = useState(defaultToolsData);
@@ -311,6 +312,14 @@ export default function Home() {
                 <li>✅ Campaign Automation</li>
               </ul>
               <a href="https://eclectic-khapse-bff2be.netlify.app/" target="_blank" className="inline-block bg-indigo-600 text-white py-2 px-6 rounded hover:bg-indigo-700">اعرف المزيد</a>
+            </div>
+          </ToolCard>
+
+          <ToolCard tool={{ id: 7 }}>
+            <div className="p-5 text-center bg-gradient-to-br from-emerald-50 to-teal-100 h-full" dir="ltr">
+              <h3 className="text-xl font-bold text-gray-900 mb-2">Scalboost</h3>
+              <p className="text-sm text-gray-600 mb-3">30+ premium AI, marketing &amp; ecommerce tools in one subscription</p>
+              <a href="https://whop.com/scalboost/scalboost?a=dlgtal" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-600 text-white py-2 px-6 rounded hover:bg-emerald-700">Get Scalboost</a>
             </div>
           </ToolCard>
         </div>
