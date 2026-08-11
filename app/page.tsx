@@ -236,9 +236,9 @@ export default function Home() {
       <div className="max-w-7xl mx-auto px-4">
         <div className="bg-[#0F172A] border border-gray-700 rounded-2xl p-6 mb-8">
           <div className="flex justify-between items-center mb-4">
-            <h2 className="font-bold text-white">🔗 Link Manager ({links.length})</h2>
+            <h2 className="font-bold text-white">🔗 مدير الروابط ({links.length})</h2>
             <button onClick={exportCSV} className="text-xs bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-1 rounded">
-              Export CSV
+              تصدير CSV
             </button>
           </div>
           <form onSubmit={addLink} className="grid md:grid-cols-3 gap-4">
@@ -305,10 +305,10 @@ export default function Home() {
             <div className="p-5 text-center bg-gradient-to-br from-blue-50 to-indigo-100 h-full">
               <h3 className="text-xl font-bold text-gray-900 mb-4">مميزاتنا الحصرية</h3>
               <ul className="text-sm text-right space-y-2 mb-3">
-                <li>✅ AI Powered Insights</li>
-                <li>✅ Real-Time Analytics</li>
-                <li>✅ Lead Generation</li>
-                <li>✅ Campaign Automation</li>
+                <li>✅ رؤى مدعومة بالذكاء الاصطناعي</li>
+                <li>✅ تحليلات في الوقت الفعلي</li>
+                <li>✅ توليد العملاء المحتملين</li>
+                <li>✅ أتمتة الحملات التسويقية</li>
               </ul>
               <a href="https://eclectic-khapse-bff2be.netlify.app/" target="_blank" className="inline-block bg-indigo-600 text-white py-2 px-6 rounded hover:bg-indigo-700">اعرف المزيد</a>
             </div>

@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Digital Solutions",
-  description: "B2B Marketing Automation Solutions",
+  description: "حلول أتمتة التسويق بين الشركات",
 };
 
 export default function RootLayout({
