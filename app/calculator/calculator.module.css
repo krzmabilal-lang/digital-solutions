@@ -1,0 +1,351 @@
+/* =========================================
+   MATERIAL DARK CALCULATOR
+   Mobile-first responsive design
+   Scoped to the /calculator route only.
+========================================= */
+
+.page {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+
+  font-family:
+    Roboto,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  background: #121212;
+  color: #ffffff;
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  touch-action: manipulation;
+}
+
+.page * {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================
+   CALCULATOR CONTAINER
+========================================= */
+
+.calculator {
+  width: 100%;
+  height: 100%;
+
+  max-width: 520px;
+
+  background: #121212;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   DISPLAY
+========================================= */
+
+.display {
+  width: 100%;
+
+  flex: 1;
+
+  min-height: 180px;
+
+  padding: 25px 20px 15px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: flex-end;
+
+  text-align: right;
+
+  background:
+    linear-gradient(
+      180deg,
+      #151515 0%,
+      #101010 100%
+    );
+
+  border-bottom: 1px solid #292929;
+
+  overflow: hidden;
+}
+
+
+/* Previous calculation */
+
+.history {
+  min-height: 30px;
+
+  color: #8f8f8f;
+
+  font-size: clamp(16px, 4vw, 22px);
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  margin-bottom: 8px;
+}
+
+
+/* Main display */
+
+.current {
+  width: 100%;
+
+  color: #ffffff;
+
+  font-size: clamp(42px, 12vw, 72px);
+
+  font-weight: 400;
+
+  line-height: 1.1;
+
+  white-space: nowrap;
+
+  overflow-x: auto;
+
+  overflow-y: hidden;
+
+  scrollbar-width: none;
+}
+
+.current::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* =========================================
+   BUTTON GRID
+========================================= */
+
+.buttons {
+  width: 100%;
+
+  padding: 10px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  grid-template-rows:
+    repeat(5, 1fr);
+
+  gap: 10px;
+
+  flex: 1;
+
+  min-height: 420px;
+}
+
+
+/* =========================================
+   BASE BUTTON
+========================================= */
+
+.btn {
+  border: none;
+
+  border-radius: 18px;
+
+  min-width: 0;
+
+  min-height: 60px;
+
+  font-family: inherit;
+
+  font-size: clamp(24px, 7vw, 32px);
+
+  font-weight: 500;
+
+  color: #ffffff;
+
+  background: #242424;
+
+  cursor: pointer;
+
+  user-select: none;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  transition:
+    transform 0.08s ease,
+    background 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+
+/* Touch feedback */
+
+.btn:active {
+  transform: scale(0.94);
+
+  background: #3a3a3a;
+}
+
+
+/* =========================================
+   NUMBER BUTTONS
+========================================= */
+
+.number {
+  background: #292929;
+}
+
+
+/* =========================================
+   FUNCTION BUTTONS
+========================================= */
+
+.function {
+  background: #333333;
+
+  color: #dddddd;
+
+  font-size: clamp(19px, 5vw, 25px);
+}
+
+
+/* =========================================
+   OPERATOR BUTTONS
+========================================= */
+
+.operator {
+  background: #3d3325;
+
+  color: #ffb74d;
+}
+
+
+/* Active operator */
+
+.operator.active {
+  background: #ff9800;
+
+  color: #121212;
+
+  box-shadow:
+    0 0 0 2px rgba(255, 152, 0, 0.25);
+}
+
+
+/* =========================================
+   EQUALS
+========================================= */
+
+.equals {
+  background: #ff9800;
+
+  color: #121212;
+
+  font-weight: 700;
+
+  grid-column: span 1;
+}
+
+.equals:active {
+  background: #ffb74d;
+}
+
+
+/* =========================================
+   ZERO BUTTON
+========================================= */
+
+.zero {
+  grid-column: span 2;
+}
+
+
+/* =========================================
+   ERROR STATE
+========================================= */
+
+.current.error {
+  color: #ff5252;
+
+  font-size: clamp(28px, 8vw, 42px);
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-height: 650px) {
+
+  .display {
+    min-height: 140px;
+    padding-top: 15px;
+  }
+
+  .buttons {
+    gap: 7px;
+    padding: 7px;
+  }
+
+  .btn {
+    min-height: 50px;
+    border-radius: 14px;
+  }
+}
+
+
+/* =========================================
+   LARGE PHONES / TABLETS
+========================================= */
+
+@media (min-width: 600px) {
+
+  .calculator {
+    height: 100vh;
+
+    max-width: 500px;
+
+    border-radius: 24px;
+
+    box-shadow:
+      0 20px 60px rgba(0, 0, 0, 0.55);
+  }
+
+  .buttons {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .btn {
+    min-height: 70px;
+  }
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.btn:focus-visible {
+  outline: 2px solid #ff9800;
+  outline-offset: 2px;
+}
